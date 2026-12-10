@@ -1,0 +1,121 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261210161337
+Username: NOURRAV\noura
+RunAs User: NOURRAV\noura
+Configuration Name: 
+Machine: NOURRAV (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\noura\AppData\Local\Programs\Microsoft VS Code\c1c08d4bc3\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 12932
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+========================================
+ SYSTEMS PROGRAMMING - ASSIGNMENT 4
+ FULL WINDOWS PROJECT RUNNER
+========================================
+info: syncing channel updates for stable-x86_64-pc-windows-msvc
+
+  stable-x86_64-pc-windows-msvc unchanged - rustc 1.100.1 (20ddd0171 20
+26-11-25)
+
+info: checking for self-update (current version: 1.29.3)
+26-11-25)
+Required toolchains are installed.
+
+========== TOOLCHAIN VERSIONS ==========
+
+
+
+
+========== CARGO PROJECT Q4 ==========
+
+
+========== CARGO PROJECT Q5 ==========
+
+
+========== STRICT ASSIGNMENT TESTS ==========
+
+========== CHECKING REQUIRED FILES ==========
+[PASS] All required source and Cargo files exist.
+
+========== CHECKING TOOLCHAINS ==========
+
+> go version
+go version go1.27.5 windows/amd64
+
+> rustc --version
+rustc 1.100.1 (20ddd0171 2026-11-25)
+
+> cargo --version
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+
+========== QUESTION 1 - MARS ==========
+
+> go run D:\Downloads\Go_and_Rust_Assignment\q1.go
+[PASS] Q1 Mars - output matches exactly
+
+========== QUESTION 1 - JUPITER ==========
+
+> go run C:\Users\noura\AppData\Local\Temp\SystemsProgramming_Assignment4_Tests\q1_jupiter.go
+[PASS] Q1 Jupiter - output matches exactly
+
+========== QUESTION 2 - FERRY FARES ==========
+
+> go run D:\Downloads\Go_and_Rust_Assignment\q2.go
+[PASS] Q2 Ferry fares - output matches exactly
+
+========== QUESTION 3 - BOOK STRUCT ==========
+
+> go run D:\Downloads\Go_and_Rust_Assignment\q3.go
+[PASS] Q3 Book struct - output matches exactly
+
+========== QUESTION 4 - TEMPERATURE CASES ==========
+
+> rustc C:\Users\noura\AppData\Local\Temp\SystemsProgramming_Assignment4_Tests\q4_37.rs -o C:\Users\noura\AppData\Local\Temp\SystemsProgramming_Assignment4_Tests\q4_37.exe
+
+> C:\Users\noura\AppData\Local\Temp\SystemsProgramming_Assignment4_Tests\q4_37.exe
+[PASS] Q4 37 degrees - output matches exactly
+
+> rustc C:\Users\noura\AppData\Local\Temp\SystemsProgramming_Assignment4_Tests\q4_22.rs -o C:\Users\noura\AppData\Local\Temp\SystemsProgramming_Assignment4_Tests\q4_22.exe
+
+> C:\Users\noura\AppData\Local\Temp\SystemsProgramming_Assignment4_Tests\q4_22.exe
+[PASS] Q4 22 degrees - output matches exactly
+
+> rustc C:\Users\noura\AppData\Local\Temp\SystemsProgramming_Assignment4_Tests\q4_5.rs -o C:\Users\noura\AppData\Local\Temp\SystemsProgramming_Assignment4_Tests\q4_5.exe
+
+> C:\Users\noura\AppData\Local\Temp\SystemsProgramming_Assignment4_Tests\q4_5.exe
+[PASS] Q4 5 degrees - output matches exactly
+
+========== QUESTION 4 - IMMUTABILITY ERROR E0384 ==========
+[PASS] Rust immutability error E0384 detected.
+
+========== QUESTION 5 - STUDENT ROSTER ==========
+
+> rustc D:\Downloads\Go_and_Rust_Assignment\q5.rs -o C:\Users\noura\AppData\Local\Temp\SystemsProgramming_Assignment4_Tests\q5.exe
+
+> C:\Users\noura\AppData\Local\Temp\SystemsProgramming_Assignment4_Tests\q5.exe
+[PASS] Q5 Student roster - output matches exactly
+
+========== FINAL TEST SUMMARY ==========
+[PASS] Q1 Mars and Jupiter
+[PASS] Q2 Ferry fares
+[PASS] Q3 Book struct
+[PASS] Q4 all three temperatures
+[PASS] Q4 E0384 demonstration
+[PASS] Q5 Student roster
+ALL OUTPUTS MATCH THE ASSIGNMENT EXPECTATIONS.
+
+========================================
+ ALL PROJECTS AND OUTPUT CHECKS PASSED
+========================================
+**********************
+Windows PowerShell transcript end
+End time: 20261210161346
+**********************
